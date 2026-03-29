@@ -1,0 +1,21 @@
+1.World Wide Web e sistem koj dava pristap do veb stranici preku browser.Se koristi http protokol.Nie barame nesto a toj ni prikazuva na primer html css.
+
+2.Se ispraka req i res. Requests e koga nie barame nesto od serverot a respone koga serverot ni praka nas podatoci.
+
+3.Node.js e environment kade js se izvrsuva na server ne na browser, a express e biblioteka sto ni pomaga i olesnuva gradenje na apps.
+
+4.MVC e model view i controller, ni pomaga za podobro i polesno da ja organizirame aplikacijata ustvari po clean code.
+
+5.Rutite se pateki kako na primer app.patch, app.post. app. get, so niv zemame nesto od serverot.
+
+6.Modulot se deli na local i core, moze da go iskoristuvame na poveke mesta.
+
+7.Veb servisot e server sto ni praka podatoci ustvari api, na primer vleguvame vo app i koga barame nesto podatocite ustvari se isprakaat do nas preku servisot.
+
+8.Jwt e avtentikacija so koja se vrsi bezbednosta za najava. Se praka token i pri sekoja najava se praka povtorno tokenot za da se prpveri dali e toj klientot.
+
+9.MongoDB e baza na podatoci koja gi cuva podatocite koi gi koristime kako JSON format.
+
+10.MongoDB e baza a mongoose e kako del od mongodb sto ni pomaga vo nejzinoto koristenje.
+
+11.Sinhronite  se vrsat so red i gi stopiraat ostanatie dodeka asinhronite se vrsat posebno vo pozadina dodeka mozat drugi funkcii da se izvrsuvaat.
